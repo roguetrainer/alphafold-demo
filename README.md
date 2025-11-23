@@ -6,11 +6,15 @@
 
 Complete practical guide to AlphaFold protein structure prediction with working code examples, visualizations, and quality assessment frameworks.
 
+![AF](./AlphaFold.png)
+
 ## 🎯 Overview
 
 This repository provides a "Hello World" for AlphaFold - five practical examples demonstrating protein structure prediction, mutation analysis, binding site identification, and quality assessment. Perfect for computational biologists, drug discovery researchers, and anyone interested in AI-driven structural biology.
 
 **Note**: This project uses synthetic/idealized structures for demonstration. For real predictions, use [ColabFold](https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold2.ipynb).
+
+![AF](./alphafold_hello_world.png]
 
 ## 🚀 Quick Start
 
