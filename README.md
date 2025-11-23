@@ -14,7 +14,7 @@ This repository provides a "Hello World" for AlphaFold - five practical examples
 
 **Note**: This project uses synthetic/idealized structures for demonstration. For real predictions, use [ColabFold](https://colab.research.google.com/github/sokrypton/ColabFold/blob/main/AlphaFold2.ipynb).
 
-![AF](./alphafold_hello_world.png]
+![AF](./alphafold_hello_world.png)
 
 ## 🚀 Quick Start
 
